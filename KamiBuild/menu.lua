@@ -1,0 +1,33 @@
+-- KamiBuild: menu shown by KamiHub. Also the list of options and their defaults for the mod itself.
+return {
+    title = { en = "Building", pt = "Construção" },
+    description = { en = "Chest range, one-swing building and build anywhere.", pt = "Alcance dos baús, construir com um golpe e em qualquer lugar." },
+    order = 30,
+    config = "config.ini",
+    items = {
+        { key = "Enabled", type = "toggle", default = true,
+          label = { en = "Mod enabled", pt = "Mod ligado" } },
+        { key = "Range", type = "choice", default = "8",
+          label = { en = "Chest range", pt = "Alcance dos baús" },
+          note = { en = "Building, crafting and stations use materials from chests this far away. Infinite: the whole map (can be heavier).",
+                   pt = "Construir, fabricar e estações usam material de baús até essa distância. Infinito: o mapa todo (pode pesar)." },
+          options = {
+              { v = "1", en = "Game", pt = "Jogo" },
+              { v = "2", en = "x2", pt = "x2" }, { v = "4", en = "x4", pt = "x4" }, { v = "8", en = "x8", pt = "x8" },
+              { v = "16", en = "x16", pt = "x16" }, { v = "inf", en = "Infinite", pt = "Infinito" },
+          } },
+        { type = "header", label = { en = "Building", pt = "Construir" } },
+        { key = "OneSwing", type = "toggle", default = true,
+          label = { en = "F9 builds the blueprints around you", pt = "F9 constrói os projetos em volta" },
+          note = { en = "Press F9: every unfinished blueprint around you gets your materials, like holding Interact on each.",
+                   pt = "Aperte F9: todos os projetos não terminados em volta recebem os materiais, como segurar Interagir em cada um." } },
+        { key = "SwingRadius", type = "choice", default = "35", needs = { OneSwing = true },
+          label = { en = "Distance", pt = "Distância" },
+          options = { { v = "10", en = "10 m", pt = "10 m" }, { v = "20", en = "20 m", pt = "20 m" },
+                      { v = "35", en = "35 m", pt = "35 m" }, { v = "50", en = "50 m", pt = "50 m" } } },
+        { key = "Anywhere", type = "toggle", default = false,
+          label = { en = "Build anywhere (test)", pt = "Construir em qualquer lugar (teste)" },
+          note = { en = "Lets you place a piece even where it shows red. Experimental.",
+                   pt = "Deixa posicionar a peça mesmo onde ela fica vermelha. Experimental." } },
+    },
+}

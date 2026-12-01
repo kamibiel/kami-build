@@ -1,0 +1,80 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:"Lucky";src:url(fonts/luckiest-guy-latin-400-normal.woff2) format("woff2")}
+  @font-face{font-family:"Nun";font-weight:900;src:url(fonts/nunito-latin-900-normal.woff2) format("woff2")}
+  html,body{margin:0;background:#000}
+  .wrap{width:1920px;height:1080px;position:relative;overflow:hidden}
+  svg{position:absolute;inset:0}
+  .title{position:absolute;left:96px;top:92px;transform:rotate(-3deg);transform-origin:left top}
+  .t1{font-family:"Lucky";font-size:176px;line-height:.88;letter-spacing:2px;color:#ffe066;
+      -webkit-text-stroke:14px #3b2412;paint-order:stroke fill;
+      text-shadow:0 12px 0 #3b2412,0 26px 40px rgba(0,0,0,.35)}
+  .t1 .b{color:#b7f05a}
+  .t1 .c{font-size:120px;color:#fff}
+  .sub{margin:30px 0 0 8px;font-family:"Nun";font-weight:900;font-size:42px;color:#fff;max-width:1000px;
+       -webkit-text-stroke:9px #3b2412;paint-order:stroke fill;text-shadow:0 6px 0 #3b2412}
+  .chips{position:absolute;left:104px;bottom:86px;display:flex;gap:16px}
+  .chip{font-family:"Nun";font-weight:900;font-size:30px;color:#3b2412;background:#ffe066;
+        border:6px solid #3b2412;border-radius:18px;padding:8px 22px;box-shadow:0 7px 0 #3b2412}
+  .chip.g{background:#b7f05a}
+  .tag{position:absolute;right:70px;top:70px;font-family:"Nun";font-weight:900;font-size:28px;color:#fff;
+       background:#3b2412;border-radius:14px;padding:10px 20px;letter-spacing:2px}
+  .big{position:absolute;font-family:"Lucky";color:#fff;-webkit-text-stroke:10px #3b2412;paint-order:stroke fill;
+       text-shadow:0 7px 0 #3b2412}
+</style></head>
+<body><div class="wrap">
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7fd3f2"/><stop offset=".6" stop-color="#bfeaf0"/><stop offset="1" stop-color="#f4e7b5"/>
+  </linearGradient>
+  <radialGradient id="sun" cx="1500" cy="420" r="620" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fffbe0"/><stop offset=".3" stop-color="#fff4b8" stop-opacity=".75"/><stop offset="1" stop-color="#fff4b8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gFar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8cc864"/><stop offset=".5" stop-color="#a9dc78"/><stop offset="1" stop-color="#78b552"/></linearGradient>
+  <linearGradient id="gMid" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f9a3a"/><stop offset=".45" stop-color="#7cc451"/><stop offset="1" stop-color="#3e8430"/></linearGradient>
+  <linearGradient id="gNear" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6e26"/><stop offset=".5" stop-color="#4f9a37"/><stop offset="1" stop-color="#245a1f"/></linearGradient>
+  <linearGradient id="dirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#5b3820"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d79a55"/><stop offset="1" stop-color="#9a6130"/></linearGradient>
+  <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb2e0"/><stop offset="1" stop-color="#3c7bb0"/></linearGradient>
+  <radialGradient id="flash" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#fff6b0"/><stop offset="1" stop-color="#ffe066" stop-opacity="0"/></radialGradient>
+  <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#2a1a0c" flood-opacity=".35"/></filter>
+</defs>
+<rect width="1920" height="1080" fill="url(#sky)"/>
+<rect width="1920" height="1080" fill="url(#sun)"/>
+<g filter="url(#blur6)" opacity=".85">
+  <path d="M760 1080 C780 700 820 380 890 60 C860 380 850 720 860 1080Z" fill="url(#gFar)"/>
+  <path d="M1100 1080 C1110 760 1150 470 1220 180 C1190 470 1180 760 1190 1080Z" fill="url(#gFar)"/>
+  <path d="M1840 1080 C1850 780 1880 520 1920 300 L1920 1080Z" fill="url(#gFar)"/>
+</g>
+<g>
+  <path d="M960 1080 C990 760 1050 500 1150 230 C1100 520 1070 790 1060 1080Z" fill="url(#gMid)"/>
+  <path d="M1700 1080 C1730 840 1800 640 1910 470 L1920 520 C1840 680 1790 870 1780 1080Z" fill="url(#gMid)"/>
+</g>
+<path d="M0 870 C320 840 640 890 980 860 C1300 832 1620 870 1920 848 L1920 1080 L0 1080Z" fill="url(#dirt)"/>
+<path d="M0 915 C400 895 800 940 1200 910 C1500 890 1750 915 1920 900 L1920 1080 L0 1080Z" fill="#4c2e19" opacity=".6"/>
+
+<g transform="translate(1080 300) rotate(-4)" filter="url(#shadow)">
+  <rect x="0" y="0" width="640" height="460" rx="20" fill="#2f6fb5" stroke="#173b63" stroke-width="12"/>
+  <g stroke="#9fd0ff" stroke-width="3" opacity=".7">
+    <line x1="0" y1="92" x2="640" y2="92"/><line x1="0" y1="184" x2="640" y2="184"/><line x1="0" y1="276" x2="640" y2="276"/><line x1="0" y1="368" x2="640" y2="368"/>
+    <line x1="128" y1="0" x2="128" y2="460"/><line x1="256" y1="0" x2="256" y2="460"/><line x1="384" y1="0" x2="384" y2="460"/><line x1="512" y1="0" x2="512" y2="460"/>
+  </g>
+  <path d="M140 380 L140 200 L320 100 L500 200 L500 380 Z" fill="none" stroke="#ffffff" stroke-width="12" stroke-linejoin="round" stroke-dasharray="26 16"/>
+  <rect x="270" y="270" width="100" height="110" fill="none" stroke="#ffffff" stroke-width="10" stroke-dasharray="20 12"/>
+</g>
+<g transform="translate(1620 520) rotate(35)" filter="url(#shadow)">
+  <rect x="-18" y="0" width="36" height="300" rx="14" fill="#c9863f" stroke="#3b2412" stroke-width="10"/>
+  <rect x="-90" y="-60" width="180" height="80" rx="18" fill="#9aa4ad" stroke="#3b2412" stroke-width="10"/>
+</g>
+<g>
+  <path d="M-60 1080 C-10 760 60 520 170 280 C130 560 120 820 130 1080Z" fill="url(#gNear)"/>
+  <path d="M1880 1080 C1860 840 1820 660 1750 540 C1850 660 1920 840 1960 1080Z" fill="url(#gNear)"/>
+</g>
+</svg>
+<div class="title"><div class="t1">KAMI<br><span class="b">BUILD</span></div><div class="sub">Chest range, build all blueprints, build anywhere.</div></div>
+<div class="chips"><span class="chip g">Chest range x16</span><span class="chip">F9 builds around</span><span class="chip">Build anywhere</span></div>
+<div class="tag">GROUNDED 2 · UE4SS MOD</div>
+</div></body></html>
